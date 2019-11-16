@@ -9,5 +9,6 @@ struct boot_info_t {
     uint32_t ramdisk_len;
     char* cmdline;
     uint32_t cmdline_len;
+    struct memmap_t* memory_map;
 }
 ```
