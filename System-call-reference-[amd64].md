@@ -7,4 +7,6 @@
 | MemoryHeapFree  | 0x1042 | `ptr voidptr` | | | |
 | MemoryVirtualAlloc  | 0x1043 | `result_ptr voidptr` | `pages u64` | | |
 | MemoryVirtualFree  | 0x1044 | `ptr voidptr` | | | |
+| MemoryPhysicalMap  | 0x1051 | `result_ptr voidptr` | `phys_addr voidptr` | `size u64` | |
+| MemoryPhysicalUnmap  | 0x1052 | `ptr voidptr` | | | |
 | DebugLog  | 0x1337 | `message byteptr` | | | |
