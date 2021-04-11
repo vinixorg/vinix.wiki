@@ -1,1 +1,1 @@
-Welcome to the vos wiki!
+Welcome to the V OS wiki!
